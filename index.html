@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="changelog-container">
+        <!-- Dark Mode Toggle -->
+        <button id="theme-toggle" class="theme-toggle">🌙</button>
+        
+        <header class="header">
+            <h1>Changelog</h1>
+            <p>Here's everything we have shipped in the past few days</p>
+        </header>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="date">September 3, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Announcing Projects on Frontend Roadmap</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 28, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Build your learning habits with learning streaks</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 25, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Git and GitHub Roadmap</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 22, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Submit your project solution and get feedback</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 15, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Backend Project ideas</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 10, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Redis roadmap</h2>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="date">August 1, 2024</div>
+                <div class="content">
+                    <div class="dot"></div>
+                    <h2>Changelog page to help you stay in the loop</h2>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <a href="#full-changelog" class="cta-button">Visit Complete Changelog</a>
+        </footer>
+    </div>
+
+    <script>
+        // Simple dark mode toggle
+        const toggle = document.getElementById('theme-toggle');
+        toggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            toggle.textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+        });
+    </script>
+</body>
+</html>
